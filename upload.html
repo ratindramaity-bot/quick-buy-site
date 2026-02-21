@@ -37,7 +37,9 @@
   <span>I agree to the Terms & Conditions</span>
 </label>
 <br><br>
-<button id="buyBtn" disabled>Buy Now</button>
+<button id="buyBtn" disabled onclick="location.href='success.html'">
+  Buy Now
+</button>
 
   <p>Terms and Conditions</p>
   <p>Contact</p>
@@ -54,6 +56,13 @@
     } else {
       button.disabled = true;
     }
+  });
+<script>
+  const checkbox = document.getElementById("agree");
+  const button = document.getElementById("buyBtn");
+
+  checkbox.addEventListener("change", function () {
+    button.disabled = !this.checked;
   });
 </script>
 </body>
