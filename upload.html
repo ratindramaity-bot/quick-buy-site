@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Page 2</title>
+  <style>
+    body{
+      font-family: Arial;
+      text-align: center;
+      background:#f4f4f4;
+    }
+    input{
+      width:260px;
+      padding:10px;
+      margin:10px;
+    }
+    button{
+      padding:10px 25px;
+      background:black;
+      color:white;
+      border:none;
+      border-radius:6px;
+    }
+  </style>
+</head>
+<body>
+
+<h2><b>QUICK BUY</b></h2>
+  <h1>Page 2</h1>
+
+  <p>Upload Image</p>
+  <input type="file"><br><br>
+
+  <p>Upload Link</p>
+  <input type="text" placeholder="Paste link here"><br><br>
+<label class="terms">
+  <input type="checkbox" id="agree">
+  <span>I agree to the Terms & Conditions</span>
+</label>
+<br><br>
+<button id="buyBtn" disabled>Buy Now</button>
+
+  <p>Terms and Conditions</p>
+  <p>Contact</p>
+<script>
+  const checkbox = document.getElementById("agree");
+  const button = document.getElementById("buyBtn");
+
+  checkbox.addEventListener("change", function () {
+    if (checkbox.checked) {
+      button.disabled = false;
+      button.onclick = function () {
+        window.location.href = "order.html";
+      };
+    } else {
+      button.disabled = true;
+    }
+  });
+</script>
+</body>
+</html>
